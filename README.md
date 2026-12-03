@@ -1,41 +1,117 @@
 # Desenvolvimento de Interface — ADS B
 
-Repositório com atividades, materiais de apoio e pequenos projetos desenvolvidos na disciplina **Desenvolvimento de Interface**. O conteúdo reúne exercícios de JavaScript e páginas/projetos web em HTML, CSS e JavaScript.
+Repositório de atividades práticas da disciplina **Desenvolvimento de Interface** do curso de **Análise e Desenvolvimento de Sistemas**.
 
-## Conteúdo do repositório
+Os exercícios apresentam conceitos fundamentais do desenvolvimento web com HTML, CSS e JavaScript, incluindo estruturação de páginas, estilização, lógica de programação, manipulação do DOM e interação com formulários.
+
+## 🛠️ Tecnologias
+
+- **HTML5** — estrutura das páginas
+- **CSS3** — apresentação e layout
+- **JavaScript** — lógica, validação e interação
+
+> Os projetos são estáticos e não utilizam frameworks ou dependências externas.
+
+## 📂 Estrutura do repositório
+
+```text
+.
+├── JavaScript/
+│   ├── Aula_01 /
+│   │   ├── Lab_01_Cadastro_Simples/
+│   │   ├── Lab_02_Calculadora/
+│   │   └── Lab_03_Calculadora_Media/
+│   ├── Aula_02 /
+│   │   ├── Aula_02_Lab_01/
+│   │   └── Aula_02_Lab_02/
+│   ├── Aula_03 /
+│   │   └── Aula_03_JavaScript/
+│   ├── Lista_Exercicios_Console_JavaScript_Aula01_CEUB.pdf
+│   ├── Material_Estudante_JavaScript_Aula01_CEUB.md
+│   └── Material_Estudante_JavaScript_Aula01_CEUB.pdf
+├── ProjetosWeb /
+│   ├── Lab01_Aula-javascript/
+│   ├── MinhaPrimeiraPag/
+│   ├── ex-javascript/
+│   └── Readme.md
+├── LICENSE
+└── README.md
+```
+
+## 📚 Conteúdos estudados
 
 ### JavaScript
 
-A pasta [`JavaScript/`](JavaScript/) organiza materiais e atividades por aula:
+- Variáveis e tipos de dados
+- Operadores aritméticos e de atribuição
+- Operadores de comparação e lógicos
+- Estruturas condicionais `if`, `else` e `else if`
+- Conversão de valores com `Number()`
+- Entrada e saída de dados
+- Validação de formulários
+- Seleção de elementos do DOM
+- Manipulação de elementos com `textContent` e `innerHTML`
+- Eventos com `addEventListener()`
+- Funções e cálculo de médias
 
-- **Aula 01** — laboratórios de cadastro simples, calculadora e cálculo de média.
-- **Aula 02** — atividades práticas organizadas em dois laboratórios.
-- **Aula 03** — atividades práticas da aula.
-- Materiais de estudo e lista de exercícios introdutórios de JavaScript.
+## 🧪 Projetos e exercícios
 
-> Os nomes das pastas seguem a organização original do repositório.
+### Cadastro simples
 
-### Projetos Web
+Localizado em [`JavaScript/Aula_01 /Lab_01_Cadastro_Simples/`](JavaScript/Aula_01%20/Lab_01_Cadastro_Simples/), reúne uma atividade introdutória de cadastro e interação com dados.
 
-A pasta [`ProjetosWeb/`](%20ProjetosWeb%20/) reúne exemplos e exercícios de desenvolvimento web:
+### Calculadora
 
-- [`MinhaPrimeiraPag`](%20ProjetosWeb%20/MinhaPrimeiraPag/) — primeira página web, com arquivos HTML, CSS e JavaScript.
-- [`Lab01_Aula-javascript`](%20ProjetosWeb%20/Lab01_Aula-javascript/) — laboratório introdutório de JavaScript para página web.
-- [`ex-javascript`](%20ProjetosWeb%20/ex-javascript/) — exercícios de JavaScript executados no console.
-- [Orientações da atividade de página HTML](%20ProjetosWeb%20/Readme.md) — requisitos do exercício de criação de uma página sobre tema livre.
+Localizada em [`JavaScript/Aula_01 /Lab_02_Calculadora/`](JavaScript/Aula_01%20/Lab_02_Calculadora/), apresenta operações matemáticas em uma interface web.
 
-## Tecnologias
+### Calculadora de média
 
-- **HTML** — estrutura das páginas;
-- **CSS** — apresentação e estilos;
-- **JavaScript** — lógica e interatividade.
+Localizada em [`JavaScript/Aula_01 /Lab_03_Calculadora_Media/`](JavaScript/Aula_01%20/Lab_03_Calculadora_Media/), trabalha o cálculo da média a partir de valores informados pelo usuário.
 
-## Como explorar e executar
+### Laboratórios das aulas 02 e 03
 
-1. Navegue pelas pastas das aulas ou dos projetos para encontrar os arquivos e materiais.
-2. Para visualizar uma página, abra o arquivo `index.html` do projeto no navegador.
-3. Para acompanhar os exercícios de JavaScript, consulte os arquivos do laboratório; quando aplicável, abra as ferramentas de desenvolvedor do navegador e verifique o console.
+Os diretórios [`Aula_02_Lab_01`](JavaScript/Aula_02%20/Aula_02_Lab_01/) e [`Aula_02_Lab_02`](JavaScript/Aula_02%20/Aula_02_Lab_02/) reúnem atividades práticas da segunda aula. Na [`Aula_03_JavaScript`](JavaScript/Aula_03%20/Aula_03_JavaScript/) estão os exercícios da terceira aula.
 
-## Objetivo
+### Primeira página web
 
-Registrar e apresentar a evolução das atividades realizadas durante a disciplina, servindo como material de consulta e portfólio de estudos.
+Localizado em [`ProjetosWeb /MinhaPrimeiraPag/`](ProjetosWeb%20/MinhaPrimeiraPag/), este projeto contém uma página inicial desenvolvida com HTML, CSS e JavaScript.
+
+### Exercícios JavaScript
+
+O diretório [`ProjetosWeb /ex-javascript/`](ProjetosWeb%20/ex-javascript/) reúne exercícios executados no console. O [`Lab01_Aula-javascript`](ProjetosWeb%20/Lab01_Aula-javascript/) apresenta práticas introdutórias aplicadas a uma página web.
+
+As orientações do exercício de criação de uma página sobre tema livre estão disponíveis em [`ProjetosWeb /Readme.md`](ProjetosWeb%20/Readme.md).
+
+## 🚀 Como executar
+
+Não é necessário instalar dependências ou configurar um servidor.
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/luisphilipeoripes/Desenvolvimento_interface_ADS_B.git
+```
+
+2. Acesse o diretório:
+
+```bash
+cd Desenvolvimento_interface_ADS_B
+```
+
+3. Abra o arquivo `index.html` do projeto desejado diretamente no navegador.
+
+Os projetos também podem ser executados com a extensão **Live Server** do VS Code ou com um servidor HTTP local:
+
+```bash
+python -m http.server 8000
+```
+
+Em seguida, acesse `http://localhost:8000` no navegador.
+
+## 📄 Licença
+
+Este projeto está licenciado sob a licença **CC0-1.0**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## 👤 Autor
+
+Desenvolvido por [Luis Philipe Oripes](https://github.com/luisphilipeoripes).
