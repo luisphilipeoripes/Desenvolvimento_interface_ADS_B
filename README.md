@@ -1,11 +1,6 @@
-<!-- ==================== BANNER SUPERIOR (ONDA + SUBTÍTULO) ==================== -->
+<!-- ==================== BANNER SUPERIOR ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:0284C7&height=145&section=header&text=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%E2%80%A2%20Turma%20ADS%20B&fontSize=17&fontColor=BAE6FD&animation=fadeIn&fontAlignY=44" />
-</div>
-
-<!-- ==================== TÍTULO PRINCIPAL COM LETRAS SAINDO UMA DE CADA VEZ ==================== -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=2800&pause=2500&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=Desenvolvimento+de+Interface" alt="Desenvolvimento de Interface" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:0284C7&height=185&section=header&text=Desenvolvimento%20de%20Interface&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" />
 </div>
 
 <!-- ==================== BADGES DO REPOSITÓRIO ==================== -->
@@ -22,7 +17,7 @@
 
 <!-- ==================== TEXTO ANIMADO ==================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Atividades+Pr%C3%A1ticas+de+Desenvolvimento+Web+(Front-End);Estrutura%C3%A7%C3%A3o+com+HTML5+e+Estiliza%C3%A7%C3%A3o+com+CSS3;L%C3%B3gica%2C+Manipula%C3%A7%C3%A3o+do+DOM+e+Eventos+com+JavaScript;Projetos+100%25+est%C3%A1ticos+sem+frameworks+externos" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=An%C3%A1lise+e+Desenvolvimento+de+Sistemas+%E2%80%A2+Turma+ADS+B;Atividades+Pr%C3%A1ticas+de+Desenvolvimento+Web+(Front-End);Estrutura%C3%A7%C3%A3o+com+HTML5+e+Estiliza%C3%A7%C3%A3o+com+CSS3;L%C3%B3gica%2C+Manipula%C3%A7%C3%A3o+do+DOM+e+Eventos+com+JavaScript" alt="Texto animado" />
 </div>
 
 ---
