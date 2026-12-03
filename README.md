@@ -1,6 +1,11 @@
-<!-- ==================== BANNER SUPERIOR ==================== -->
+<!-- ==================== BANNER SUPERIOR (ONDA + SUBTÍTULO) ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:0284C7&height=220&section=header&text=Desenvolvimento%20de%20Interface&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%E2%80%A2%20Turma%20ADS%20B&descAlignY=60&descSize=17&descColor=BAE6FD" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:0284C7&height=145&section=header&text=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%E2%80%A2%20Turma%20ADS%20B&fontSize=17&fontColor=BAE6FD&animation=fadeIn&fontAlignY=44" />
+</div>
+
+<!-- ==================== TÍTULO PRINCIPAL COM LETRAS SAINDO UMA DE CADA VEZ ==================== -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=2800&pause=2500&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=Desenvolvimento+de+Interface" alt="Desenvolvimento de Interface" />
 </div>
 
 <!-- ==================== BADGES DO REPOSITÓRIO ==================== -->
@@ -109,17 +114,8 @@
 │   └── Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf
 ├── ProjetosWeb /
 │   ├── Lab01_Aula-javascript/
-│   │   ├── index.html
-│   │   └── script.js
 │   ├── MinhaPrimeiraPag/
-│   │   ├── index.html
-│   │   ├── script.js
-│   │   └── style.css
 │   ├── ex-javascript/
-│   │   └── Script_console
 │   └── Readme.md
 ├── LICENSE
 └── README.md
-```
-
-</details>
